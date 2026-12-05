@@ -28,7 +28,22 @@
         </nav>
         <div class="nav-actions">
           <a href="../index.html" class="btn btn-gold btn-sm">Main Exhibition</a>
+          <button
+            type="button"
+            class="mobile-menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            onclick="var d=document.getElementById('page-mobile-drawer');var open=d.classList.toggle('is-open');this.setAttribute('aria-expanded',open);"
+          >
+            &#9776;
+          </button>
         </div>
+      </div>
+      <div id="page-mobile-drawer" class="mobile-drawer">
+        <a href="../index.html" class="mobile-nav-link">Home</a>
+        <a href="about.html" class="mobile-nav-link">About</a>
+        <a href="archaeological-sites.html" class="mobile-nav-link is-active">Sites</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
       </div>
     </header>
 

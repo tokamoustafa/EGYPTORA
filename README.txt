@@ -23,8 +23,8 @@ responsive web design and non-destructive image restoration.
 2. TECHNOLOGIES USED
 -------------------------------------------------------------------------------
 - HTML5 (Semantic markup: header, nav, main, section, article, figure, footer, form)
-- CSS3 (External stylesheet, CSS Custom Properties, Flexbox, Media Queries)
-- TypeScript & React (Interactive SPA powering the live Vite exhibition on port 3000)
+- CSS3 (External stylesheet, CSS Custom Properties, Flexbox, Media Queries, RTL support)
+- TypeScript & React (Interactive bilingual EN/AR SPA powering the live exhibition)
 - Standalone HTML5 Multi-Page Templates (pages/about.html, archaeological-sites.html, contact.html)
 - ImageMagick CLI (Programmatic pre-visualization of the 5 edited plates in images/edited/)
 - Adobe Photoshop CC (Manual workflow documented in photoshop/MANUAL_PSD_GUIDE.txt)
@@ -86,8 +86,10 @@ EGYPTORA/
 ├── photoshop/
 │   └── MANUAL_PSD_GUIDE.txt          (Instructions to create image1.psd–image5.psd)
 └── src/
-    ├── App.tsx                       (Main application layout)
-    ├── data/egyptoraData.ts          (Verified historical & visual dataset)
-    ├── styles/egyptora.css           (Pure CSS3 & Flexbox design system)
+    ├── App.tsx                       (Main application layout & EN/AR state)
+    ├── data/
+    │   ├── egyptoraData.ts           (Verified English historical & visual dataset)
+    │   └── egyptoraDataAr.ts         (Arabic localization dataset & UI dictionary)
+    ├── styles/egyptora.css           (Pure CSS3, Flexbox & RTL design system)
     ├── components/                   (Modular exhibition sections)
     └── assets/images/                (Bundled exhibition & comparison imagery)

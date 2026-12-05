@@ -10,10 +10,10 @@ interface FormValues {
 }
 
 interface FormErrors {
-  name?: string;
-  email?: string;
-  subject?: string;
-  message?: string;
+  name?: boolean;
+  email?: boolean;
+  subject?: boolean;
+  message?: boolean;
 }
 
 interface ContactSectionProps {
@@ -35,16 +35,16 @@ export function ContactSection({ lang }: ContactSectionProps) {
   const validate = (data: FormValues): FormErrors => {
     const nextErrors: FormErrors = {};
     if (!data.name.trim() || data.name.trim().length < 2) {
-      nextErrors.name = copy.errors.name;
+      nextErrors.name = true;
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email.trim())) {
-      nextErrors.email = copy.errors.email;
+      nextErrors.email = true;
     }
     if (!data.subject.trim() || data.subject.trim().length < 3) {
-      nextErrors.subject = copy.errors.subject;
+      nextErrors.subject = true;
     }
     if (!data.message.trim() || data.message.trim().length < 10) {
-      nextErrors.message = copy.errors.message;
+      nextErrors.message = true;
     }
     return nextErrors;
   };
@@ -173,7 +173,7 @@ export function ContactSection({ lang }: ContactSectionProps) {
                   onChange={(e) => setValues({ ...values, name: e.target.value })}
                   aria-invalid={Boolean(errors.name)}
                 />
-                {errors.name && <span className="form-error">{errors.name}</span>}
+                {errors.name && <span className="form-error">{copy.errors.name}</span>}
               </div>
 
               <div className="form-field">
@@ -190,7 +190,7 @@ export function ContactSection({ lang }: ContactSectionProps) {
                   onChange={(e) => setValues({ ...values, email: e.target.value })}
                   aria-invalid={Boolean(errors.email)}
                 />
-                {errors.email && <span className="form-error">{errors.email}</span>}
+                {errors.email && <span className="form-error">{copy.errors.email}</span>}
               </div>
             </div>
 
@@ -208,7 +208,7 @@ export function ContactSection({ lang }: ContactSectionProps) {
                 onChange={(e) => setValues({ ...values, subject: e.target.value })}
                 aria-invalid={Boolean(errors.subject)}
               />
-              {errors.subject && <span className="form-error">{errors.subject}</span>}
+              {errors.subject && <span className="form-error">{copy.errors.subject}</span>}
             </div>
 
             <div className="form-field">
@@ -224,7 +224,7 @@ export function ContactSection({ lang }: ContactSectionProps) {
                 onChange={(e) => setValues({ ...values, message: e.target.value })}
                 aria-invalid={Boolean(errors.message)}
               />
-              {errors.message && <span className="form-error">{errors.message}</span>}
+              {errors.message && <span className="form-error">{copy.errors.message}</span>}
             </div>
 
             <div>
