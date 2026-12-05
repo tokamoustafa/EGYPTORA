@@ -1,0 +1,6 @@
+{
+  "name": "EGYPTORA – Explore the Eternal Civilization",
+  "description": "A digital museum and multimedia exhibition platform exploring Ancient Egyptian archaeological sites, historical periods, monumental architecture, pharaohs, and archival photographic restoration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

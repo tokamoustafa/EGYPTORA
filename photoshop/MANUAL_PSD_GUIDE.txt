@@ -1,0 +1,75 @@
+===============================================================================
+EGYPTORA – MANUAL ADOBE PHOTOSHOP (.PSD) CREATION GUIDE
+===============================================================================
+
+HONEST DELIVERABLE STATUS:
+- Five original archaeological photographs are saved in: images/original/
+- Five programmatically processed edited versions (via ImageMagick) are saved in: images/edited/
+- Adobe Photoshop desktop software is NOT installed in this automated web environment,
+  so binary .psd project files (photoshop/image1.psd – photoshop/image5.psd) have NOT
+  been fabricated or forged.
+
+To complete the editable .psd deliverables in Adobe Photoshop before final academic
+submission, follow these non-destructive layer workflows on the 5 original files:
+
+-------------------------------------------------------------------------------
+1. photoshop/image1.psd  (Source: images/original/image1_giza_pyramids.jpg)
+-------------------------------------------------------------------------------
+Techniques: Brightness/Contrast, Vibrance, Unsharp Mask Sharpening
+Steps:
+  1. Open images/original/image1_giza_pyramids.jpg in Adobe Photoshop.
+  2. Convert Background layer to a Smart Object (Filter > Convert for Smart Filters).
+  3. Add Adjustment Layer: Brightness/Contrast (+7 Brightness, +20 Contrast).
+  4. Add Adjustment Layer: Vibrance (+15 Vibrance, +5 Saturation).
+  5. Apply Filter > Sharpen > Unsharp Mask (Amount: 120%, Radius: 1.5 px, Threshold: 2).
+  6. Save working file as photoshop/image1.psd (with all layers intact).
+  7. Export JPEG as images/edited/image1_giza_pyramids_edited.jpg.
+
+-------------------------------------------------------------------------------
+2. photoshop/image2.psd  (Source: images/original/image2_karnak_temple.jpg)
+-------------------------------------------------------------------------------
+Techniques: Color Correction (Levels & Color Balance) and Lighting Enhancement
+Steps:
+  1. Open images/original/image2_karnak_temple.jpg in Adobe Photoshop.
+  2. Add Adjustment Layer: Levels (Input black: 12, midtone gamma: 1.12, white: 242).
+  3. Add Adjustment Layer: Color Balance (Midtones: +8 Red, +4 Yellow for warm sandstone).
+  4. Add subtle Dodge/Burn layer (50% Gray, Soft Light blend mode) along sunbeams.
+  5. Save working file as photoshop/image2.psd.
+  6. Export JPEG as images/edited/image2_karnak_temple_edited.jpg.
+
+-------------------------------------------------------------------------------
+3. photoshop/image3.psd  (Source: images/original/image3_abu_simbel.jpg)
+-------------------------------------------------------------------------------
+Techniques: Cropping & Architectural Composition Enhancement
+Steps:
+  1. Open images/original/image3_abu_simbel.jpg in Adobe Photoshop.
+  2. Select Crop Tool (C) with Rule of Thirds overlay; crop to ~74% width/height
+     centering the four colossal seated statues of Ramesses II.
+  3. Add Adjustment Layer: Curves for gentle S-curve contrast and cliff shadow depth.
+  4. Save working file as photoshop/image3.psd.
+  5. Export JPEG as images/edited/image3_abu_simbel_edited.jpg.
+
+-------------------------------------------------------------------------------
+4. photoshop/image4.psd  (Source: images/original/image4_egyptian_statue.jpg)
+-------------------------------------------------------------------------------
+Techniques: Background Removal / Isolation & Subject Enhancement
+Steps:
+  1. Open images/original/image4_egyptian_statue.jpg in Adobe Photoshop.
+  2. Duplicate layer and use Object Selection Tool / Pen Tool to select the granite bust.
+  3. Create a Layer Mask isolating the statue, or place a feathered dark Radial Gradient
+     mask behind the subject to suppress distracting gallery walls.
+  4. Add Brightness/Contrast (+8 Brightness, +24 Contrast) clipped to the statue layer.
+  5. Save working file as photoshop/image4.psd.
+  6. Export JPEG as images/edited/image4_egyptian_statue_edited.jpg.
+
+-------------------------------------------------------------------------------
+5. photoshop/image5.psd  (Source: images/original/image5_luxor_temple.jpg)
+-------------------------------------------------------------------------------
+Techniques: Split-Tone Color Grading & Contrast Adjustment
+Steps:
+  1. Open images/original/image5_luxor_temple.jpg in Adobe Photoshop.
+  2. Add Adjustment Layer: Color Lookup or Camera Raw Filter Color Grading
+     (Shadows: cool deep indigo; Highlights: warm sandstone gold).
+  3. Add Adjustment Layer: Brightness/Contrast (+6 Brightness, +22 Contrast).
+  4. Save working file as photoshop/image5.psd.
+  5. Export JPEG as images/edited/image5_luxor_temple_edited.jpg.
